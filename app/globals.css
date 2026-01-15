@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  @apply bg-paper-50 text-ink-950 antialiased;
+}
+
+a {
+  @apply text-ink-950;
+}
+
+::selection {
+  background: rgba(38, 48, 105, 0.18);
+}
+
+.container {
+  @apply mx-auto w-full max-w-7xl px-4;
+}

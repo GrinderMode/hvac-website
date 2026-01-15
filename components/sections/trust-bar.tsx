@@ -59,7 +59,7 @@ export function TrustBar() {
       <div className="container">
         <div className="mx-auto max-w-2xl text-center">
           <div className="inline-flex rounded-full border border-ink-950/10 bg-brand-600 px-4 py-2 text-xs font-extrabold tracking-[0.12em] text-white">
-            IT'S ABOUT YOUR COMFORT
+            IT’S ABOUT YOUR COMFORT
           </div>
           <h2 className="mt-4 text-3xl font-black tracking-tight text-ink-950 md:text-4xl">
             A better HVAC experience from start to finish.
